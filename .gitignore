@@ -1,0 +1,18 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos temporários Python
+__pycache__/
+*.py[cod]
+
+# Arquivos gerados pelo PyInstaller
+build/
+dist/
+
+# Configurações da IDE
+.idea/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
