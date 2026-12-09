@@ -1,5 +1,7 @@
 # 🐱 Missão Petisco
 
+![Menu principal do Missão Petisco](screenshots/photo-jogo.png)
+
 Um jogo desenvolvido em Python no qual três gatinhas embarcam em uma aventura para chegar ao tão desejado pote de petiscos!
 
 Escolha sua personagem favorita, desvie dos obstáculos e enfrente os desafios dessa missão.
